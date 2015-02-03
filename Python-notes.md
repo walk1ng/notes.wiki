@@ -45,3 +45,6 @@ using pip to install paramiko module
 2. sudo apt-get install python-dev   
 3. sudo pip install pycrypto  
 4. sudo pip install paramiko  
+
+paramiko的安装与使用：  
+http://www.cnblogs.com/gannan/archive/2012/02/06/2339883.html
