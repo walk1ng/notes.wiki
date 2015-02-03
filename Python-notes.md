@@ -7,6 +7,12 @@ http://blog.csdn.net/jerk_zhang/article/details/20058395
 ### 3. 装饰器(decorator):
 http://www.cnblogs.com/rhcad/archive/2011/12/21/2295507.html
 
+### 4. Python变长参数，参数解包:  
+http://www.360doc.com/content/14/1202/09/6227677_429763976.shtml
+
+### 5. Python zip函数:  
+http://www.cnblogs.com/frydsh/archive/2012/07/10/2585370.html
+
 文本
 str  
 in, not in  
