@@ -6,3 +6,19 @@ http://blog.csdn.net/jerk_zhang/article/details/20058395
 
 ### 3. 装饰器(decorator):
 http://www.cnblogs.com/rhcad/archive/2011/12/21/2295507.html
+
+文本
+str
+in, not in
+index()
+find()
+startswith()
+endswith()
+slice[]
+lstrip(),rstrip(),strip()
+upper()
+lower()
+split()
+splitlines()
+join()
+replace()
