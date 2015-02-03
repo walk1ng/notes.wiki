@@ -27,3 +27,21 @@ replace()
 
 unicode
 
+xml ElementTree
+
+urllib
+
+open(file,mode,buf_size)
+'r','w','a','b'
+try/finally ---> file.close()
+with open(...) as file --> file.__enter__(), file.__exit__()
+
+
+pip 
+installation: https://pip.pypa.io/en/latest/installing.html
+
+using pip to install paramiko module  
+1. sudo pip install pexpect  
+2. sudo apt-get install python-dev   
+3. sudo pip install pycrypto  
+4. sudo pip install paramiko  
